@@ -170,3 +170,15 @@ string result = transport switch
 
 Console.WriteLine(result);
 
+// Индивидуальное
+int number = 42;
+string result3 = number switch
+{
+    < 0 => "Отрицательное",
+    >= 0 and <= 9 => "Однозначное",
+    >= 10 and <= 99 => "Двузначное",
+    _ => "Трёхзначное или больше"
+};
+
+Console.WriteLine($"Число: {number}");
+Console.WriteLine(result3);
